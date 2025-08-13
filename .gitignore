@@ -2,6 +2,8 @@
 __pycache__/
 *.py[cod]
 *$py.class
+**/*cache/
+*.pyc
 
 # C extensions
 *.so
@@ -26,6 +28,9 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+dist
+dist-ssr
+/dist-ssr
 
 # PyInstaller
 #  Usually these files are written by a python script from a template
@@ -104,21 +109,66 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.DS_Store
+Thumbs.db
 
-# Spyder project settings
-.spyderproject
-.spyproject
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# Rope project settings
-.ropeproject
+# Diagnostic reports (https://nodejs.org/api/report.html)
+.report/
 
-# mkdocs documentation
-/site
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
 
-# mypy
-.mypy_cache/
-.dmypy.json
-dmypy.json
+# Directory for the build output.
+dist
+dist-ssr
+/dist
+/dist-ssr
 
-# Pyre type checker
-.pyre/
+# Dependency directories.
+node_modules/
+
+# Optional npm cache directory
+.npm/
+
+# Optional pnpm store directory
+.pnpm-store/
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Optional Prettier cache
+.prettiercache
+
+# Optional Vue Devtools
+.vue-devtools/
+
+# Local configuration files.
+
+
+# VS Code settings
+.vscode/
+
+
+# Local secrets
+*.pem
+*.key
+*.cert
