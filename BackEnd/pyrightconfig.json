@@ -1,0 +1,9 @@
+{
+  "typeCheckingMode": "basic",
+  "include": ["src/", "tests/"],
+  "exclude": ["**/queries/", "**/static/"],
+  "reportUnknownMemberType": false,
+  "reportInvalidTypeForm": false,
+  "reportOptionalMemberAccess": false,
+  "reportArgumentType": false
+}
